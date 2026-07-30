@@ -1,0 +1,7 @@
+<template>
+    <template for:each={accounts.data} for:item="acc">
+        <p key={acc.Id}>
+            {acc.Name} -  {acc.Industry}
+        </p>
+    </template>
+</template>
